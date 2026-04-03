@@ -1,6 +1,57 @@
-__pycache__/
-*.pyc
+# Environment variables
 .env
+.env.local
+.env.*.local
+
+# Secrets
+*.pem
+*.key
+*.cert
+*.crt
+
+# Docker
 mysql_data/
 volumes/
+docker-compose.override.yml
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# Logs
+*.log
+*.pid
+*.seed
+*.pid.lock
+
+# OS
 .DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+*.swp
+*.swo
+
+# IDE
+.vscode/
+.idea/
+*.sublime-*
+
+# Local development
+*.local
+*.orig
+*.rej
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
